@@ -1,0 +1,214 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#1d1d2e;
+
+    color:white;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    padding-top:40px;
+}
+
+/* MAIN APP */
+
+.app{
+    width:700px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+h1{
+    margin-bottom:30px;
+
+    font-size:32px;
+
+    font-weight:bold;
+}
+
+/* INPUT SECTION */
+
+.timer-input-container{
+
+    width:100%;
+
+    background:#34344a;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+}
+
+.set-time-text{
+    font-size:18px;
+}
+
+/* INPUTS */
+
+.inputs{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.inputs input{
+
+    width:70px;
+
+    background:transparent;
+
+    border:none;
+
+    border-bottom:2px solid white;
+
+    outline:none;
+
+    color:white;
+
+    font-size:28px;
+
+    text-align:center;
+}
+
+.inputs input::placeholder{
+    color:white;
+}
+
+.inputs span{
+    font-size:28px;
+}
+
+/* BUTTON */
+
+#startBtn{
+
+    background:#f0f757;
+
+    border:none;
+
+    padding:10px 25px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    font-size:16px;
+}
+
+/* CURRENT TIMERS */
+
+.current-timers{
+
+    width:220px;
+
+    background:#39393f;
+
+    padding:12px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    font-weight:bold;
+}
+
+/* EMPTY MESSAGE */
+
+#emptyMessage{
+    margin-top:20px;
+}
+
+/* TIMER CARD */
+
+.timer-card{
+
+    width:100%;
+
+    background:#34344a;
+
+    border-radius:10px;
+
+    padding:18px 20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.left-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.time-left{
+    font-size:18px;
+}
+
+.time-display{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn{
+
+    background:#f0f757;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}
+
+/* TIMER ENDED */
+
+.timer-ended{
+
+    background:#f0f757;
+
+    color:black;
+}
+
+.timer-ended .delete-btn{
+
+    background:#34344a;
+
+    color:white;
+}
